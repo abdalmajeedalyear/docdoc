@@ -1,0 +1,8 @@
+flutter_native_splash:
+  # إعدادات الأجهزة القديمة (أقل من أندرويد 12)
+  color: "#ffffff"
+  image: assets/images/splash.png
+  fullscreen: true
+
+  # إعدادات جهازك (أندرويد 12 وما فوق) - يجب ملؤها
+  android_12:
